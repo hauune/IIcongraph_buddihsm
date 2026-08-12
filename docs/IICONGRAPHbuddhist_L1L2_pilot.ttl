@@ -1,0 +1,250 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
+@prefix icon: <https://w3id.org/icon/ontology/> .
+@prefix iig: <https://w3id.org/iicongraph/data/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+iig:Cybernated a dul:Agent .
+
+iig:ICGQ1002903511 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q100290351 ;
+    icon:recognizedImage iig:Q100290351IMGQ1283351 .
+
+iig:ICGQ1002905351 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q100290535 ;
+    icon:recognizedImage iig:Q100290535IMGQ10010371 .
+
+iig:ICGQ1002912421 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q100291242 ;
+    icon:recognizedImage iig:Q100291242IMGQ1283351 .
+
+iig:ICGQ1003108811 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q100310881 ;
+    icon:recognizedImage iig:Q100310881IMGQ1283351 .
+
+iig:ICGQ1003109121 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q100310912 ;
+    icon:recognizedImage iig:Q100310912IMGQ1283351 .
+
+iig:ICGQ1003109151 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q100310915 ;
+    icon:recognizedImage iig:Q100310915IMGQ1283351 .
+
+iig:ICGQ1003109161 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q100310916 ;
+    icon:recognizedImage iig:Q100310916IMGQ1283351 .
+
+iig:ICGQ1003110611 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q100311061 ;
+    icon:recognizedImage iig:Q100311061IMGQ1283351 .
+
+iig:ICGQ1003153911 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q100315391 ;
+    icon:recognizedImage iig:Q100315391IMGQ1283351 .
+
+iig:ICGQ1003745251 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q100374525 ;
+    icon:recognizedImage iig:Q100374525IMGQ1283351 .
+
+iig:ICGQ1315448911 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q131544891 ;
+    icon:recognizedImage iig:Q131544891IMGQ11887141 .
+
+iig:ICGQ1325947601 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q132594760 ;
+    icon:recognizedImage iig:Q132594760IMGQ20063881 .
+
+iig:ICGQ1325990261 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q132599026 ;
+    icon:recognizedImage iig:Q132599026IMGQ20063881 .
+
+iig:ICGQ1326010811 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q132601081 ;
+    icon:recognizedImage iig:Q132601081IMGQ20063881 .
+
+iig:ICGQ1334571031 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q133457103 ;
+    icon:recognizedImage iig:Q133457103IMGQ8184681 .
+
+iig:ICGQ1346262661 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q134626266 ;
+    icon:recognizedImage iig:Q134626266IMGQ20063881 .
+
+iig:ICGQ492285041 a icon:IconographicalRecognition ;
+    crm:P14_carried_out_by iig:wikidataCommunity ;
+    dul:includesAgent iig:wikidataCommunity ;
+    icon:aboutWorkOfArt wd:Q49228504 ;
+    icon:recognizedImage iig:Q49228504IMGQ17599161 .
+
+wd:Q100290351 a icon:Artwork ;
+    rdfs:label "Indra fighting with Mahisasura" ;
+    icon:iconographicallyDepicts wd:Q128335 .
+
+wd:Q100290535 a icon:Artwork ;
+    rdfs:label "Varuna - the god of the Ocean pays homage to Rama" ;
+    icon:iconographicallyDepicts wd:Q1001037 .
+
+wd:Q100291242 a icon:Artwork ;
+    rdfs:label "Krishna and Indra on Mount Govardhana" ;
+    icon:iconographicallyDepicts wd:Q128335 .
+
+wd:Q100310881 a icon:Artwork ;
+    rdfs:label "Indra seated on throne" ;
+    icon:iconographicallyDepicts wd:Q128335 .
+
+wd:Q100310912 a icon:Artwork ;
+    rdfs:label "Indra with Raja Harishchandra" ;
+    icon:iconographicallyDepicts wd:Q128335 .
+
+wd:Q100310915 a icon:Artwork ;
+    rdfs:label "Indra receiving Yamaraja at the door of a palace" ;
+    icon:iconographicallyDepicts wd:Q128335 .
+
+wd:Q100310916 a icon:Artwork ;
+    rdfs:label "Vritrasura challenging Indra" ;
+    icon:iconographicallyDepicts wd:Q128335 .
+
+wd:Q100311061 a icon:Artwork ;
+    rdfs:label "Brahma, Indra and Shiva conversing with Brahmana" ;
+    icon:iconographicallyDepicts wd:Q128335 .
+
+wd:Q100315391 a icon:Artwork ;
+    rdfs:label "Indra praying to  Krishna" ;
+    icon:iconographicallyDepicts wd:Q128335 .
+
+wd:Q100374525 a icon:Artwork ;
+    rdfs:label "Images in Rocks: Indra and Indrani on Airavata" ;
+    icon:iconographicallyDepicts wd:Q128335 .
+
+wd:Q131544891 a icon:Artwork ;
+    rdfs:label "Unknown Title" ;
+    icon:iconographicallyDepicts wd:Q1188714 .
+
+wd:Q132594760 a icon:Artwork ;
+    rdfs:label "Unknown Title" ;
+    icon:iconographicallyDepicts wd:Q2006388 .
+
+wd:Q132599026 a icon:Artwork ;
+    rdfs:label "Unknown Title" ;
+    icon:iconographicallyDepicts wd:Q2006388 .
+
+wd:Q132601081 a icon:Artwork ;
+    rdfs:label "Unknown Title" ;
+    icon:iconographicallyDepicts wd:Q2006388 .
+
+wd:Q133457103 a icon:Artwork ;
+    rdfs:label "Benzaiten, the Goddess of Music and Good Fortune" ;
+    icon:iconographicallyDepicts wd:Q818468 .
+
+wd:Q134626266 a icon:Artwork ;
+    rdfs:label "Unknown Title" ;
+    icon:iconographicallyDepicts wd:Q2006388 .
+
+wd:Q49228504 a icon:Artwork ;
+    rdfs:label "Kinoe-ne (Daikokuten)" ;
+    icon:iconographicallyDepicts wd:Q1759916 .
+
+iig:Q100290351IMGQ1283351 a icon:Image ;
+    icon:hasCharacter wd:Q128335 .
+
+iig:Q100290535IMGQ10010371 a icon:Image ;
+    icon:hasCharacter wd:Q1001037 .
+
+iig:Q100291242IMGQ1283351 a icon:Image ;
+    icon:hasCharacter wd:Q128335 .
+
+iig:Q100310881IMGQ1283351 a icon:Image ;
+    icon:hasCharacter wd:Q128335 .
+
+iig:Q100310912IMGQ1283351 a icon:Image ;
+    icon:hasCharacter wd:Q128335 .
+
+iig:Q100310915IMGQ1283351 a icon:Image ;
+    icon:hasCharacter wd:Q128335 .
+
+iig:Q100310916IMGQ1283351 a icon:Image ;
+    icon:hasCharacter wd:Q128335 .
+
+iig:Q100311061IMGQ1283351 a icon:Image ;
+    icon:hasCharacter wd:Q128335 .
+
+iig:Q100315391IMGQ1283351 a icon:Image ;
+    icon:hasCharacter wd:Q128335 .
+
+iig:Q100374525IMGQ1283351 a icon:Image ;
+    icon:hasCharacter wd:Q128335 .
+
+iig:Q131544891IMGQ11887141 a icon:Image ;
+    icon:hasCharacter wd:Q1188714 .
+
+iig:Q132594760IMGQ20063881 a icon:Image ;
+    icon:hasCharacter wd:Q2006388 .
+
+iig:Q132599026IMGQ20063881 a icon:Image ;
+    icon:hasCharacter wd:Q2006388 .
+
+iig:Q132601081IMGQ20063881 a icon:Image ;
+    icon:hasCharacter wd:Q2006388 .
+
+iig:Q133457103IMGQ8184681 a icon:Image ;
+    icon:hasCharacter wd:Q818468 .
+
+iig:Q134626266IMGQ20063881 a icon:Image ;
+    icon:hasCharacter wd:Q2006388 .
+
+iig:Q49228504IMGQ17599161 a icon:Image ;
+    icon:hasCharacter wd:Q1759916 .
+
+wd:Q1001037 a icon:Character ;
+    rdfs:label "Varuna" .
+
+wd:Q1188714 a icon:Character ;
+    rdfs:label "Virūpākṣa" .
+
+wd:Q1759916 a icon:Character ;
+    rdfs:label "Daikokuten" .
+
+wd:Q818468 a icon:Character ;
+    rdfs:label "Benzaiten" .
+
+wd:Q2006388 a icon:Character ;
+    rdfs:label "Skanda" .
+
+wd:Q128335 a icon:Character ;
+    rdfs:label "Indra" .
+
+iig:wikidataCommunity a dul:Agent .
+
